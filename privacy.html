@@ -27,6 +27,14 @@
 <li>Shared records older than one year are no longer used. Settings → Delete my data deletes the records your device shared and its anonymous ID.</li>
 </ul>
 
+<h2>Detection quality reports (optional, off by default)</h2>
+<ul>
+<li>If you turn on Settings → Help improve detection, NeverFined sends an anonymous report each time it decides whether to alert you after a drive, and later what happened to that alert (you paid, tapped "Not parked", ignored it, or paid manually soon after no alert was shown).</li>
+<li>A report contains only: the decision (no alert / waiting / silent / sound alert) and a short reason code; yes/no signals (car Bluetooth, walking, walked away, charging, engine off); the distance from where your car was last parked rounded to 50 m; GPS accuracy rounded to 5 m; the number of candidate zones; how many times you marked the spot "Not parked" (0, 1 or 2+); the hour of the week (for example "Tuesday 9–10"); the app version, platform (iOS or Android), a random report ID and the random anonymous app ID.</li>
+<li>Reports never include your location or coordinates, zone code, plate number, name, phone number or the exact time.</li>
+<li>We use them only to measure and improve how accurate parking detection is. They are stored in the same Google Firebase service described above. You can turn reports off at any time; Settings → Delete my data also deletes the reports your device sent.</li>
+</ul>
+
 <h2>Payments and SMS</h2>
 <ul>
 <li>NeverFined never sends SMS or WhatsApp messages by itself and does not read your messages. It opens your Messages app (or WhatsApp, if you choose) with the payment text filled in; you decide whether to tap Send.</li>
