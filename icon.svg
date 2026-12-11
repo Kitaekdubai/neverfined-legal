@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E4D78"/><stop offset="1" stop-color="#082F4B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- yellow parking sign tile -->
+  <rect x="232" y="196" width="520" height="560" rx="120" fill="#FABD1A"/>
+  <!-- P letter: stem + bowl (navy) -->
+  <path d="M392 300 h170 a138 138 0 0 1 0 276 h-80 v104 h-90 z M482 380 v116 h76 a58 58 0 0 0 0 -116 z" fill="#0A3D61" fill-rule="evenodd"/>
+  <!-- green check badge -->
+  <circle cx="742" cy="742" r="150" fill="#1FB25A" stroke="#082F4B" stroke-width="36"/>
+  <path d="M672 744 l48 48 l96 -104" fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
