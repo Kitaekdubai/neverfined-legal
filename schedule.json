@@ -1,5 +1,19 @@
 {
   "_note": "NeverFined schedule overrides. Apps re-read this every 12h. Add UAE public-holiday free dates (YYYY-MM-DD) and the Ramadan paid windows once RTA/Parkin announce them. Empty = standard rules (Mon-Sat 08:00-22:00 paid, Sunday free).",
   "free_dates": [],
-  "ramadan": null
+  "ramadan": {
+    "start": "2027-02-08",
+    "end": "2027-03-09",
+    "paid_windows": [
+      [
+        "08:00",
+        "18:00"
+      ],
+      [
+        "20:00",
+        "24:00"
+      ]
+    ],
+    "_status": "expected dates (moon sighting); update when Parkin announces"
+  }
 }
