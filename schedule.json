@@ -1,5 +1,5 @@
 {
-  "_note": "NeverFined schedule overrides. Apps re-read this every 12h (also when parking is detected / app opened). free_dates: whole-day free (YYYY-MM-DD; 365N stays paid). ramadan: paid windows. zone_hours: per-zone Mon-Sat paid window, e.g. 621Q 08:00-24:00. extra_zones: paid areas missing from the Dec 2025 map {code,lat,lng,r m}; inside the circle the app offers that code. unmapped: areas inside the map box that are paid but missing from the map {lat,lng,r}; the app asks for the zone there instead of staying silent. always_paid: zone codes paid 24h incl. Sunday (365N built in). Add only areas confirmed by Parkin/RTA or major UAE press.",
+  "_note": "NeverFined schedule overrides. Apps re-read this every 12h (also when parking is detected / app opened). free_dates: whole-day free (YYYY-MM-DD; 365N stays paid). ramadan: paid windows. zone_hours: per-zone Mon-Sat paid window, e.g. 621Q 08:00-24:00. extra_zones: paid areas missing from the Dec 2025 map {code,lat,lng,r m}; inside the circle the app offers that code. unmapped: areas inside the map box that are paid but missing from the map {lat,lng,r}; the app asks for the zone there instead of staying silent. always_paid: zone codes paid 24h incl. Sunday (365N built in). Add only areas confirmed by Parkin/RTA or major UAE press. non_parkin: areas run by another operator (Parkonic) where a 7275 SMS doesn't count {lat,lng,r,op}; the app shows a notice instead of a 7275 prompt.",
   "free_dates": [],
   "ramadan": {
     "start": "2027-02-08",
@@ -24,7 +24,7 @@
       "lng": 55.3245,
       "r": 1000,
       "area": "Al Jaddaf",
-      "src": "Al Jaddaf 326C on-street / 326D off-street, Mon-Sat 8-22 (Gulf News 31 Aug 2025)"
+      "src": "Al Jaddaf 326C on-street / 326D off-street, Mon-Sat 8-22 (Gulf News 31 Aug 2025); 326G Dubai Healthcare City Phase 2 (Khaleej Times 10 Apr 2026)"
     },
     {
       "code": "326D",
@@ -32,7 +32,15 @@
       "lng": 55.3245,
       "r": 1000,
       "area": "Al Jaddaf",
-      "src": "Al Jaddaf 326C on-street / 326D off-street, Mon-Sat 8-22 (Gulf News 31 Aug 2025)"
+      "src": "Al Jaddaf 326C on-street / 326D off-street, Mon-Sat 8-22 (Gulf News 31 Aug 2025); 326G Dubai Healthcare City Phase 2 (Khaleej Times 10 Apr 2026)"
+    },
+    {
+      "code": "326G",
+      "lat": 25.2115,
+      "lng": 55.3245,
+      "r": 1000,
+      "area": "Al Jaddaf / DHCC Phase 2",
+      "src": "Al Jaddaf 326C on-street / 326D off-street, Mon-Sat 8-22 (Gulf News 31 Aug 2025); 326G Dubai Healthcare City Phase 2 (Khaleej Times 10 Apr 2026)"
     },
     {
       "code": "251C",
@@ -62,12 +70,39 @@
       "code": "684T",
       "lat": 25.048,
       "lng": 55.19,
-      "r": 1100,
+      "r": 950,
       "area": "Jumeirah Village Triangle",
-      "src": "Khaleej Times Dec 2026: JVT 684T since Dec 2025 (684TR villa permits not added: SMS payment unconfirmed)"
+      "src": "Khaleej Times Dec 2026: JVT 684T since Dec 2025 (villa permit zone 684TR not added: SMS payment unconfirmed). r kept clear of JVC (Parkonic)"
+    },
+    {
+      "code": "101G",
+      "lat": 25.315,
+      "lng": 55.3,
+      "r": 1200,
+      "area": "Dubai Islands",
+      "src": "Khaleej Times: Dubai Islands zone 101G, 24 hours, Dh4.20/h; circle kept north of the Deira shoreline"
+    },
+    {
+      "code": "321F",
+      "lat": 25.272,
+      "lng": 55.268,
+      "r": 900,
+      "area": "Dubai Maritime City",
+      "src": "Gulf News: 321F, 8am-10pm Mon-Sat, Sundays and holidays free"
+    },
+    {
+      "code": "591P",
+      "lat": 25.028,
+      "lng": 55.15,
+      "r": 900,
+      "area": "Al Furjan",
+      "src": "The National 7 Nov 2026: Al Furjan 591P"
     }
   ],
-  "always_paid": [],
+  "always_paid": [
+    "101G",
+    "614W"
+  ],
   "zone_hours": {
     "621Q": [
       "08:00",
@@ -75,24 +110,6 @@
     ]
   },
   "unmapped": [
-    {
-      "lat": 25.059,
-      "lng": 55.209,
-      "r": 1300,
-      "area": "Jumeirah Village Circle"
-    },
-    {
-      "lat": 25.299,
-      "lng": 55.3,
-      "r": 2000,
-      "area": "Dubai Islands"
-    },
-    {
-      "lat": 25.272,
-      "lng": 55.268,
-      "r": 900,
-      "area": "Dubai Maritime City"
-    },
     {
       "lat": 25.083,
       "lng": 55.236,
@@ -104,6 +121,24 @@
       "lng": 55.27,
       "r": 800,
       "area": "Business Bay core"
+    }
+  ],
+  "non_parkin": [
+    {
+      "lat": 25.059,
+      "lng": 55.209,
+      "r": 1300,
+      "op": "Parkonic",
+      "area": "Jumeirah Village Circle",
+      "src": "Khaleej Times / Gulf News 2026: JVC paid parking run by Parkonic (P117), every day"
+    },
+    {
+      "lat": 25.12,
+      "lng": 55.38,
+      "r": 1800,
+      "op": "Parkonic",
+      "area": "Dubai Silicon Oasis",
+      "src": "The National Aug 2026: DSO P107/P112 run by Parkonic"
     }
   ]
 }
