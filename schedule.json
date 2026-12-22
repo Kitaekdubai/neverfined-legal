@@ -1,5 +1,5 @@
 {
-  "_note": "NeverFined schedule overrides. Apps re-read this every 12h (also when parking is detected / app opened). free_dates: whole-day free (YYYY-MM-DD; 365N stays paid). ramadan: paid windows. zone_hours: per-zone Mon-Sat paid window, e.g. 621Q 08:00-24:00. extra_zones: paid areas missing from the Dec 2025 map {code,lat,lng,r m}; inside the circle the app offers that code. unmapped: areas inside the map box that are paid but missing from the map {lat,lng,r}; the app asks for the zone there instead of staying silent. always_paid: zone codes paid 24h incl. Sunday (365N built in). Add only areas confirmed by Parkin/RTA or major UAE press. non_parkin: areas run by another operator (Parkonic) where a 7275 SMS doesn't count {lat,lng,r,op}; the app shows a notice instead of a 7275 prompt.",
+  "_note": "NeverFined schedule overrides. Apps re-read this every 12h (also when parking is detected / app opened). free_dates: whole-day free (YYYY-MM-DD; 365N stays paid). ramadan: paid windows. zone_hours: per-zone Mon-Sat paid window, e.g. 621Q 08:00-24:00. extra_zones: paid areas missing from the Dec 2025 map {code,lat,lng,r m}; inside the circle the app offers that code. unmapped: areas inside the map box that are paid but missing from the map {lat,lng,r}; the app asks for the zone there instead of staying silent. always_paid: zone codes paid 24h incl. Sunday (365N built in). Add only areas confirmed by Parkin/RTA or major UAE press. non_parkin: areas run by another operator (Parkonic) where a 7275 SMS doesn't count {lat,lng,r,op}; the app shows a notice instead of a 7275 prompt. zone_hours may add a third item \"daily\" = paid on Sunday too.",
   "free_dates": [],
   "ramadan": {
     "start": "2027-02-08",
@@ -103,6 +103,16 @@
     "591P": [
       "08:00",
       "24:00"
+    ],
+    "675T": [
+      "08:00",
+      "22:00",
+      "daily"
+    ],
+    "812T": [
+      "08:00",
+      "22:00",
+      "daily"
     ]
   },
   "unmapped": [
@@ -117,17 +127,58 @@
       "lng": 55.27,
       "r": 800,
       "area": "Business Bay core"
+    },
+    {
+      "lat": 25.048,
+      "lng": 55.19,
+      "r": 900,
+      "area": "Jumeirah Village Triangle",
+      "src": "Parkin 684T since Dec 2025, villa areas 684TR from 15 Dec 2026 (Khaleej Times); code left to the sign"
+    },
+    {
+      "lat": 25.11,
+      "lng": 55.245,
+      "r": 1200,
+      "area": "Dubai Hills Estate",
+      "src": "Gulf News 2024: Parkin paid parking, Mon-Sat 8-22"
+    },
+    {
+      "lat": 25.071,
+      "lng": 55.146,
+      "r": 700,
+      "area": "Jumeirah Lakes Towers",
+      "src": "Gulf News Oct 2026: Parkin manages 2,800 JLT spaces"
+    },
+    {
+      "lat": 25.065,
+      "lng": 55.243,
+      "r": 700,
+      "area": "Arjan",
+      "src": "Gulf News 2024: 6 new paid parking areas"
+    },
+    {
+      "lat": 25.087,
+      "lng": 55.316,
+      "r": 600,
+      "area": "Majan",
+      "src": "Gulf News 2024: 6 new paid parking areas"
+    },
+    {
+      "lat": 25.095,
+      "lng": 55.369,
+      "r": 900,
+      "area": "Liwan / DLRC",
+      "src": "Gulf News 2024: 6 new paid parking areas"
+    },
+    {
+      "lat": 25.221,
+      "lng": 55.335,
+      "r": 500,
+      "area": "Jaddaf Waterfront",
+      "src": "Al Jaddaf paid parking (Gulf News 2025); outside the 326 circle"
     }
   ],
   "non_parkin": [
-    {
-      "lat": 25.059,
-      "lng": 55.209,
-      "r": 1300,
-      "op": "Parkonic",
-      "area": "Jumeirah Village Circle",
-      "src": "Khaleej Times / Gulf News 2026: JVC paid parking run by Parkonic (P117), every day"
-    },
     {
       "lat": 25.12,
       "lng": 55.38,
@@ -143,6 +194,22 @@
       "op": "Parkonic",
       "area": "Discovery Gardens",
       "src": "The National 15 Jan 2026: Discovery Gardens paid parking by Parkonic"
+    },
+    {
+      "lat": 25.062,
+      "lng": 55.212,
+      "r": 800,
+      "op": "Parkonic",
+      "area": "Jumeirah Village Circle (north)",
+      "src": "Khaleej Times / Gulf News 2026: JVC paid parking run by Parkonic (P117), every day; split into two circles to stay clear of JVT (Parkin)"
+    },
+    {
+      "lat": 25.054,
+      "lng": 55.215,
+      "r": 600,
+      "op": "Parkonic",
+      "area": "Jumeirah Village Circle (south)",
+      "src": "as above"
     }
   ]
 }
