@@ -1,5 +1,5 @@
 {
-  "_note": "NeverFined schedule overrides. Apps re-read this every 12h. Add UAE public-holiday free dates (YYYY-MM-DD) and the Ramadan paid windows once RTA/Parkin announce them. Empty = standard rules (Mon-Sat 08:00-22:00 paid, Sunday free). extra_zones = paid areas missing from the Dec 2025 map: {code, lat, lng, r metres}; apps from the next release treat them as paid zones. always_paid = zone codes paid 24h incl. Sunday (365N is built in). Add only areas confirmed by Parkin/RTA.",
+  "_note": "NeverFined schedule overrides. Apps re-read this every 12h (also when parking is detected / app opened). free_dates: whole-day free (YYYY-MM-DD; 365N stays paid). ramadan: paid windows. zone_hours: per-zone Mon-Sat paid window, e.g. 621Q 08:00-24:00. extra_zones: paid areas missing from the Dec 2025 map {code,lat,lng,r m}; inside the circle the app offers that code. unmapped: areas inside the map box that are paid but missing from the map {lat,lng,r}; the app asks for the zone there instead of staying silent. always_paid: zone codes paid 24h incl. Sunday (365N built in). Add only areas confirmed by Parkin/RTA or major UAE press.",
   "free_dates": [],
   "ramadan": {
     "start": "2027-02-08",
@@ -24,7 +24,7 @@
       "lng": 55.3245,
       "r": 1000,
       "area": "Al Jaddaf",
-      "src": "Gulf News/PropertyFinder 2025-26: Al Jaddaf 326C on-street, 326D off-street"
+      "src": "Al Jaddaf 326C on-street / 326D off-street, Mon-Sat 8-22 (Gulf News 31 Aug 2025)"
     },
     {
       "code": "326D",
@@ -32,23 +32,23 @@
       "lng": 55.3245,
       "r": 1000,
       "area": "Al Jaddaf",
-      "src": "Gulf News/PropertyFinder 2025-26: Al Jaddaf 326C on-street, 326D off-street"
+      "src": "Al Jaddaf 326C on-street / 326D off-street, Mon-Sat 8-22 (Gulf News 31 Aug 2025)"
     },
     {
       "code": "251C",
-      "lat": 25.219,
-      "lng": 55.421,
-      "r": 1500,
+      "lat": 25.224,
+      "lng": 55.4228,
+      "r": 1200,
       "area": "Mirdif",
-      "src": "Khaleej Times May 2025: Mirdif 251C on-street, 251D off-street"
+      "src": "Mirdif 251C on-street / 251D off-street from 26 May 2025 (Khaleej Times); centre per Wikipedia, radius kept clear of City Centre Mirdif"
     },
     {
       "code": "251D",
-      "lat": 25.219,
-      "lng": 55.421,
-      "r": 1500,
+      "lat": 25.224,
+      "lng": 55.4228,
+      "r": 1200,
       "area": "Mirdif",
-      "src": "Khaleej Times May 2025: Mirdif 251C on-street, 251D off-street"
+      "src": "Mirdif 251C on-street / 251D off-street from 26 May 2025 (Khaleej Times); centre per Wikipedia, radius kept clear of City Centre Mirdif"
     },
     {
       "code": "621Q",
@@ -56,24 +56,54 @@
       "lng": 55.408,
       "r": 1500,
       "area": "International City",
-      "src": "Parkin, from 1 Feb 2026: International City 621Q"
+      "src": "Parkin via Gulf News: 621Q from 1 Feb 2026, 8am-midnight, Sunday free"
     },
     {
       "code": "684T",
-      "lat": 25.057,
-      "lng": 55.189,
-      "r": 800,
+      "lat": 25.048,
+      "lng": 55.19,
+      "r": 1100,
       "area": "Jumeirah Village Triangle",
-      "src": "Khaleej Times Dec 2026: JVT 684T (since Dec 2025), villa areas 684TR from 15 Dec 2026"
-    },
-    {
-      "code": "684TR",
-      "lat": 25.057,
-      "lng": 55.189,
-      "r": 800,
-      "area": "JVT villas",
-      "src": "Khaleej Times Dec 2026: JVT 684T (since Dec 2025), villa areas 684TR from 15 Dec 2026"
+      "src": "Khaleej Times Dec 2026: JVT 684T since Dec 2025 (684TR villa permits not added: SMS payment unconfirmed)"
     }
   ],
-  "always_paid": []
+  "always_paid": [],
+  "zone_hours": {
+    "621Q": [
+      "08:00",
+      "24:00"
+    ]
+  },
+  "unmapped": [
+    {
+      "lat": 25.059,
+      "lng": 55.209,
+      "r": 1300,
+      "area": "Jumeirah Village Circle"
+    },
+    {
+      "lat": 25.299,
+      "lng": 55.3,
+      "r": 2000,
+      "area": "Dubai Islands"
+    },
+    {
+      "lat": 25.272,
+      "lng": 55.268,
+      "r": 900,
+      "area": "Dubai Maritime City"
+    },
+    {
+      "lat": 25.083,
+      "lng": 55.236,
+      "r": 700,
+      "area": "Dubai Science Park"
+    },
+    {
+      "lat": 25.185,
+      "lng": 55.27,
+      "r": 800,
+      "area": "Business Bay core"
+    }
+  ]
 }
