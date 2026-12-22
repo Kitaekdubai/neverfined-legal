@@ -17,6 +17,63 @@
     "_status": "expected dates (moon sighting); update when Parkin announces"
   },
   "founding": true,
-  "extra_zones": [],
+  "extra_zones": [
+    {
+      "code": "326C",
+      "lat": 25.2115,
+      "lng": 55.3245,
+      "r": 1000,
+      "area": "Al Jaddaf",
+      "src": "Gulf News/PropertyFinder 2025-26: Al Jaddaf 326C on-street, 326D off-street"
+    },
+    {
+      "code": "326D",
+      "lat": 25.2115,
+      "lng": 55.3245,
+      "r": 1000,
+      "area": "Al Jaddaf",
+      "src": "Gulf News/PropertyFinder 2025-26: Al Jaddaf 326C on-street, 326D off-street"
+    },
+    {
+      "code": "251C",
+      "lat": 25.219,
+      "lng": 55.421,
+      "r": 1500,
+      "area": "Mirdif",
+      "src": "Khaleej Times May 2025: Mirdif 251C on-street, 251D off-street"
+    },
+    {
+      "code": "251D",
+      "lat": 25.219,
+      "lng": 55.421,
+      "r": 1500,
+      "area": "Mirdif",
+      "src": "Khaleej Times May 2025: Mirdif 251C on-street, 251D off-street"
+    },
+    {
+      "code": "621Q",
+      "lat": 25.164,
+      "lng": 55.408,
+      "r": 1500,
+      "area": "International City",
+      "src": "Parkin, from 1 Feb 2026: International City 621Q"
+    },
+    {
+      "code": "684T",
+      "lat": 25.057,
+      "lng": 55.189,
+      "r": 800,
+      "area": "Jumeirah Village Triangle",
+      "src": "Khaleej Times Dec 2026: JVT 684T (since Dec 2025), villa areas 684TR from 15 Dec 2026"
+    },
+    {
+      "code": "684TR",
+      "lat": 25.057,
+      "lng": 55.189,
+      "r": 800,
+      "area": "JVT villas",
+      "src": "Khaleej Times Dec 2026: JVT 684T (since Dec 2025), villa areas 684TR from 15 Dec 2026"
+    }
+  ],
   "always_paid": []
 }
