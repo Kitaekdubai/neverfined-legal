@@ -92,11 +92,11 @@
     },
     {
       "code": "675T",
-      "lat": 25.04,
-      "lng": 55.248,
-      "r": 700,
+      "lat": 25.0415,
+      "lng": 55.2515,
+      "r": 600,
       "area": "Dubai Studio City",
-      "src": "The National 1 Nov 2025 / Gulf News: Studio City 675T, 8am-10pm daily"
+      "src": "The National 1 Nov 2025 / Gulf News: Studio City 675T, 8am-10pm daily; centre per aroundus (25.0410, 55.2517), r 600 keeps clear of Motor City and Damac Hills"
     }
   ],
   "always_paid": [
@@ -193,6 +193,22 @@
       "area": "Jaddaf Waterfront",
       "src": "Al Jaddaf paid parking (Gulf News 2025); outside the 326 circle",
       "loud": true
+    },
+    {
+      "lat": 25.187,
+      "lng": 55.287,
+      "r": 700,
+      "area": "Business Bay east / Bay Square",
+      "loud": true,
+      "src": "Business Bay Parkin streets missing from the Dec 2025 map (nearest polygon ~1.9 km)"
+    },
+    {
+      "lat": 25.183,
+      "lng": 55.257,
+      "r": 600,
+      "area": "Business Bay west",
+      "loud": true,
+      "src": "Business Bay Parkin streets missing from the Dec 2025 map"
     }
   ],
   "non_parkin": [
