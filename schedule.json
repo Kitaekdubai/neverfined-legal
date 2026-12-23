@@ -209,6 +209,14 @@
       "area": "Business Bay west",
       "loud": true,
       "src": "Business Bay Parkin streets missing from the Dec 2025 map; west edge kept ~250 m east of Sheikh Zayed Road"
+    },
+    {
+      "lat": 25.222,
+      "lng": 55.403,
+      "r": 800,
+      "area": "Mirdif west (inside map box, west of the 251 circle)",
+      "loud": false,
+      "src": "Mirdif 251C/251D (Khaleej Times May 2025); street limits not published, so the west strip asks for the code silently"
     }
   ],
   "non_parkin": [
