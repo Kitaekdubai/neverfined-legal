@@ -89,7 +89,7 @@
       "lng": 55.15,
       "r": 750,
       "area": "Al Furjan",
-      "src": "Gulf News 12 Nov 2026 / The National 7 Nov 2026: Al Furjan 591P, 8am-midnight; r 800 keeps clear of Discovery Gardens (Parkonic)"
+      "src": "Gulf News 12 Nov 2026 / The National 7 Nov 2026: Al Furjan 591P, 8am-midnight; r 750 keeps clear of Discovery Gardens (Parkonic)"
     },
     {
       "code": "675T",
@@ -170,6 +170,14 @@
       "r": 900,
       "area": "JVT villa areas",
       "src": "Khaleej Times / Gulf News 12 Dec 2026: 684TR from 15 Dec 2026, hours not published"
+    },
+    {
+      "code": "676H",
+      "lat": 25.024,
+      "lng": 55.252,
+      "r": 1000,
+      "area": "DAMAC Hills 1",
+      "src": "Khaleej Times 11 May 2026: Parkin zone 676H, 8am-10pm Mon-Sat; The National 12 Dec 2025: ~500 on-street spaces in Damac Hills 1. Centre: Google community centre, r covers the community core"
     }
   ],
   "always_paid": [
@@ -217,6 +225,10 @@
       "22:00"
     ],
     "672F": [
+      "08:00",
+      "22:00"
+    ],
+    "676H": [
       "08:00",
       "22:00"
     ]
@@ -341,6 +353,14 @@
       "r": 800,
       "op": "Parkonic",
       "area": "Dubai Silicon Oasis east"
+    },
+    {
+      "lat": 25.0965,
+      "lng": 55.1385,
+      "r": 350,
+      "op": "Salik (Shamal)",
+      "area": "Dubai Harbour",
+      "src": "WAM / Gulf News Jul 2026: Dubai Harbour parking paid via Salik, not Parkin 7275. Nearest Parkin polygon 1.17 km"
     }
   ],
   "recoded": {
