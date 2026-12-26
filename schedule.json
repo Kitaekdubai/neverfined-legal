@@ -334,6 +334,13 @@
       "op": "Parkonic",
       "area": "Discovery Gardens",
       "src": "The National 15 Jan 2026: Discovery Gardens paid parking by Parkonic"
+    },
+    {
+      "lat": 25.1259,
+      "lng": 55.402,
+      "r": 800,
+      "op": "Parkonic",
+      "area": "Dubai Silicon Oasis east"
     }
   ],
   "recoded": {
